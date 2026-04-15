@@ -1,0 +1,148 @@
+<div class="d-flex flex-column min-vh-100 bg-light">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+    <div class="container">
+
+      <!-- LOGO -->
+      <a class="navbar-brand fw-bold logo-text">
+        🌿 HydroHarvest
+      </a>
+
+      <!-- TOGGLER -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- CENTER -->
+      <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+
+        <!-- LINKS -->
+        <ul class="navbar-nav gap-3">
+
+          <li class="nav-item">
+            <a class="nav-link custom-link" routerLink="/" routerLinkActive="active-link">Home</a>
+          </li>
+
+          <li class="nav-item">
+          <a class="nav-link custom-link" routerLink="/about" routerLinkActive="active-link">
+            About
+          </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link custom-link" routerLink="/enquiry">Enquiry</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link custom-link">Products</a>
+          </li>
+
+        </ul>
+
+        <!-- SEARCH BAR -->
+        <div class="search-box mx-3 d-none d-lg-block">
+          <input type="text" placeholder="Search products..." />
+        </div>
+
+        <!-- RIGHT -->
+        <div class="d-flex align-items-center gap-3">
+          <a class="btn btn-outline-success btn-sm px-3" routerLink="/signupseller">
+            Become a Seller
+          </a>
+
+
+          <!-- <span class="cart-icon">🛒</span> -->
+
+          <a class="btn btn-outline-success btn-sm px-3" routerLink="/login">
+            Login
+          </a>
+
+          <a class="btn btn-outline-success btn-sm px-3" routerLink="/signUp">
+            Sign Up
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+  </nav>
+
+  
+
+  <!-- CONTENT -->
+  <div class="container flex-grow-1 my-4">
+    <router-outlet></router-outlet>
+  </div>
+
+  <footer class="footer mt-auto">
+
+  <!-- TOP SECTION -->
+  <div class="container py-5">
+
+    <div class="row gy-4">
+
+      <!-- BRAND -->
+      <div class="col-md-4">
+        <h4 class="fw-bold brand-text">🌿 HydroHarvest</h4>
+        <p class="footer-desc">
+          Fresh farming powered by hydroponics, aquaponics & aeroponics.
+          We connect farmers directly to customers.
+        </p>
+
+        <!-- SOCIAL -->
+        <div class="social-icons mt-3">
+          <span>🌐</span>
+          <span>📘</span>
+          <span>📸</span>
+          <span>🐦</span>
+        </div>
+      </div>
+
+      <!-- LINKS -->
+      <div class="col-md-2">
+        <h6 class="footer-title">Company</h6>
+        <ul class="list-unstyled">
+          <li><a routerLink="/" class="footer-link">Home</a></li>
+          <li><a routerLink="/about" class="footer-link">About</a></li>
+          <li><a routerLink="/products" class="footer-link">Products</a></li>
+          <li><a routerLink="/enquiry" class="footer-link">Enquiry</a></li>
+        </ul>
+      </div>
+
+      <!-- SUPPORT -->
+      <div class="col-md-3">
+        <h6 class="footer-title">Support</h6>
+        <ul class="list-unstyled">
+          <li><a class="footer-link">Help Center</a></li>
+          <li><a class="footer-link">Privacy Policy</a></li>
+          <li><a class="footer-link">Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="col-md-3">
+        <h6 class="footer-title">Contact</h6>
+        <p class="footer-contact">📍 Sangli ,India</p>
+        <p class="footer-contact">📧 support&#64;hydroharvest.co</p>
+        <p class="footer-contact">📞 +91 7720872353</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- DIVIDER -->
+  <div class="divider"></div>
+
+  <!-- BOTTOM -->
+  <div class="footer-bottom text-center py-3">
+    © 2026 <span class="text-success fw-bold">HydroHarvest</span> — Built for smart farming 🌿
+  </div>
+
+</footer>
+
+  
+
+</div>

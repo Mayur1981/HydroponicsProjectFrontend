@@ -1,0 +1,70 @@
+<div class="login-page">
+
+  <!-- BACKGROUND -->
+  <div class="bg-image"></div>
+
+  <!-- CENTER BOX -->
+  <div class="center-box">
+
+    <div class="login-panel">
+
+      <!-- BRAND -->
+      <div class="logo">
+        🌿 HydroHarvest
+      </div>
+
+      <!-- LOGIN VIEW -->
+      <div *ngIf="viewMode === 'login'">
+
+        <h2>Welcome back</h2>
+
+        <p class="subtitle">
+          Login to continue or 
+          <a (click)="viewMode='selectRole'">create account</a>
+        </p>
+
+        <div *ngIf="error" class="alert alert-danger">
+          {{ error }}
+        </div>
+
+        <input type="email"
+          [(ngModel)]="loginRequest.email"
+          placeholder="Email address"
+          class="input">
+
+        <input type="password"
+          [(ngModel)]="loginRequest.password"
+          placeholder="Password"
+          class="input">
+
+        <button (click)="login()" class="btn-main">
+          Login
+        </button>
+
+      </div>
+
+      <!-- ROLE VIEW -->
+      <div *ngIf="viewMode === 'selectRole'" class="text-center">
+
+        <h2>Create Account</h2>
+        <p class="subtitle">Select your role</p>
+
+        <button class="btn-main" (click)="goToCustomer()">
+          👤 Customer
+        </button>
+
+        <button class="btn-secondary" (click)="goToSeller()">
+          🛒 Seller
+        </button>
+
+        <br><br>
+
+        <a (click)="viewMode='login'">← Back to login</a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

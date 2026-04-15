@@ -1,0 +1,118 @@
+/* PAGE */
+.login-page {
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+ 
+  position: relative;
+  z-index: 1;   /* ABOVE background */
+  height: 100vh;
+}
+  
+
+
+/* BACKGROUND IMAGE */
+.bg-image {
+  position: fixed;
+  inset: 0;
+
+  background: url('/assets/images/customerlogin.jpeg') no-repeat center center;
+  background-size: cover;
+
+  z-index: -1;   /* IMPORTANT */
+}
+
+
+/* CENTER ALIGN */
+.center-box {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 💎 LOGIN PANEL */
+.login-panel {
+  width: 360px;
+  padding: 40px;
+  border-radius: 14px;
+
+  background: white;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+}
+
+/* LOGO */
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* TITLE */
+h2 {
+  margin-bottom: 10px;
+}
+
+/* SUBTITLE */
+.subtitle {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* INPUT */
+.input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+.input:focus {
+  border-color: #22c55e;
+  box-shadow: 0 0 0 2px rgba(34,197,94,0.2);
+}
+
+/* BUTTON PRIMARY */
+.btn-main {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #22c55e;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  background: #16a34a;
+}
+
+/* BUTTON SECONDARY */
+.btn-secondary {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #22c55e;
+  color: #22c55e;
+  background: transparent;
+  margin-top: 10px;
+}
+
+/* LINKS */
+a {
+  color: #22c55e;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .login-panel {
+    width: 90%;
+  }
+}
