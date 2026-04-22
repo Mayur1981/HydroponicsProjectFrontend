@@ -70,7 +70,7 @@ loading: boolean = false;
   //   };
   //   reader.readAsDataURL(file);
   // }
-  onImageSelected(event: Event) {
+  onImageSelected(event: any) {
   const input = event.target as HTMLInputElement;
   const file = input.files?.[0];
   if (!file) return;
@@ -117,6 +117,23 @@ loading: boolean = false;
     this.isEdit = true;
     this.newCategory = { ...c };
     this.imagePreview = c.imageUrl;
+  }
+
+  deleteCategory(id: number) {
+    if (!confirm("Are you sure to delete?")) return;
+    this.categoryService.delete(id).subscribe({
+      next: (res: any) => {
+        this.success = res.message;
+        setTimeout(()=>{
+          this.success='';
+        },3000);
+        this.loadCategories();
+      },
+      error: (err) => {
+        this.error = err.error || err.message || "Failed to delete";
+        console.error(err);
+      }
+    })
   }
 
 

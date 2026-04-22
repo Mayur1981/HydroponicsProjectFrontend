@@ -22,7 +22,8 @@ export const routes: Routes = [
             {path:'about',loadComponent:()=>import('./components/user/about/about.component').then(m=>m.AboutComponent)},
             {path:'signupseller',loadComponent:()=>import('./components/user/seller/seller.component').then(m=>m.SellerComponent)},
             {path:'logincustomer',loadComponent:()=>import('./components/user/login/login.component').then(m=>m.LoginComponent)},   
-            {path:'loginseller',loadComponent:()=>import('./components/user/login/login.component').then(m=>m.LoginComponent)}
+            {path:'loginseller',loadComponent:()=>import('./components/user/login/login.component').then(m=>m.LoginComponent)},
+            {path:'product',loadComponent:()=>import('./components/user/product-list/product-list.component').then(m=>m.ProductListComponent)}
         ]
     },
     {

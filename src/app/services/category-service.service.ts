@@ -30,7 +30,7 @@ export class CategoryService {
     return this.http.put<ICategory>(`${this.baseUrl}/${id}`, category);
   }
 
-  delete(id: number): Observable<void> {
-    return this.http.delete<void>(`${this.baseUrl}/${id}`);
+  delete(id: number): Observable<String> {
+    return this.http.delete<String>(`${this.baseUrl}/${id}`);
   }
 }
