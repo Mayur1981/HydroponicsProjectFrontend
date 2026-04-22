@@ -1,0 +1,145 @@
+/* ===== BASE ===== */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(120deg, #fdf2f8, #e0f2fe);
+  overflow-x: hidden;
+}
+
+/* ===== ANIMATED BACKGROUND ===== */
+body::before {
+  content: "";
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  background: #c4b5fd;
+  filter: blur(120px);
+  top: -150px;
+  left: -150px;
+  animation: float1 10s infinite alternate ease-in-out;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  width: 400px;
+  height: 400px;
+  background: #7dd3fc;
+  filter: blur(120px);
+  bottom: -150px;
+  right: -150px;
+  animation: float2 12s infinite alternate ease-in-out;
+}
+
+@keyframes float1 {
+  from { transform: translateY(0px); }
+  to { transform: translateY(60px); }
+}
+
+@keyframes float2 {
+  from { transform: translateX(0px); }
+  to { transform: translateX(-60px); }
+}
+
+/* ===== SIDEBAR (GLASS) ===== */
+.sidebar {
+  width: 250px;
+  background: rgba(255,255,255,0.35);
+  backdrop-filter: blur(20px);
+  border-right: 1px solid rgba(255,255,255,0.3);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+/* NAV */
+.nav-link {
+  padding: 10px;
+  border-radius: 10px;
+  color: #64748b;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  background: rgba(255,255,255,0.5);
+  transform: translateX(6px);
+}
+
+.nav-link.active {
+  background: linear-gradient(135deg, #a78bfa, #60a5fa);
+  color: white;
+}
+
+/* ===== TOPBAR ===== */
+.topbar {
+  height: 70px;
+  background: rgba(255,255,255,0.35);
+  backdrop-filter: blur(20px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* SEARCH */
+.search {
+  background: rgba(255,255,255,0.6);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+/* ===== CONTENT ===== */
+.content {
+  padding: 20px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* ===== FLOATING CARDS ===== */
+.card {
+  padding: 20px;
+  border-radius: 18px;
+  font-weight: 500;
+  background: rgba(255,255,255,0.4);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+/* Hover floating */
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* Gradient cards */
+.c1 { background: linear-gradient(135deg, #fbcfe8, #a5b4fc); }
+.c2 { background: linear-gradient(135deg, #bae6fd, #93c5fd); }
+.c3 { background: linear-gradient(135deg, #bbf7d0, #86efac); }
+.c4 { background: linear-gradient(135deg, #fde68a, #fca5a5); }
+
+/* MAIN CARD */
+.main-card {
+  background: rgba(255,255,255,0.4);
+  backdrop-filter: blur(25px);
+  border-radius: 20px;
+  padding: 40px;
+  margin-top: 20px;
+}
+
+/* ===== BUTTON ===== */
+.logout {
+  background: rgba(255,255,255,0.5);
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.logout:hover {
+  background: #ef4444;
+  color: white;
+}

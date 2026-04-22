@@ -1,57 +1,25 @@
-<div class="d-flex">
+<div class="layout d-flex">
 
   <!-- Sidebar -->
-  <div class="bg-dark text-white p-3 vh-100" style="width: 250px;">
-    <h4 class="text-center mb-4">🛒 ECOM ADMIN</h4>
+  <aside class="sidebar p-3">
+    <h5 class="logo mb-4">ECOM</h5>
 
     <ul class="nav flex-column">
-
-      <li class="nav-item">
-        <a class="nav-link text-white" routerLink="/admin/dashboard">Dashboard</a>
-      </li>
-
-      <li class="nav-item">
-        <a class="nav-link text-white">Products</a>
-      </li>
-
-      <li class="nav-item">
-        <a class="nav-link text-white" routerLink="/admin/categories">Categories</a>
-      </li>
-
-      <li class="nav-item">
-        <a class="nav-link text-white">Companies</a>
-      </li>
-
-      <li class="nav-item">
-        <a class="nav-link text-white">Orders</a>
-      </li>
-
-      <li class="nav-item">
-        <a class="nav-link text-white">Feedback</a>
-      </li>
-
-      <li class="nav-item">
-        <a class="nav-link text-white">Enquiries</a>
-      </li>
-
-      
+      <li><a class="nav-link active" routerLink="/admin/dashboard">Dashboard</a></li>
+      <li><a class="nav-link">Products</a></li>
+      <li><a class="nav-link" routerLink = "/admin/category" >Categories</a></li>
+      <li><a class="nav-link">Companies</a></li>
+      <li><a class="nav-link">Orders</a></li>
+      <li><a class="nav-link">Feedback</a></li>
+      <li><a class="nav-link">Enquiries</a></li>
     </ul>
 
-    <button class="btn btn-danger w-100 mt-4" (click)="logout()">Logout</button>
-  </div>
+    <button class="logout mt-4 w-100">Logout</button>
+  </aside>
 
-  <!-- Main Content -->
-  <div class="flex-grow-1">
-
-    <!-- Topbar -->
-    <nav class="navbar navbar-light bg-light px-3 shadow-sm">
-      <span class="navbar-brand mb-0 h5">Admin Dashboard</span>
-    </nav>
-
-    <!-- Page Content -->
-    <div class="container mt-4">
-      <router-outlet></router-outlet>
-    </div>
+  <!-- Main -->
+  <div class="main flex-grow-1">
+<router-outlet></router-outlet>
 
   </div>
 

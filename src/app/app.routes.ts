@@ -4,9 +4,10 @@ import { CustomerLayoutComponent } from './layout/customer-layout/customer-layou
 import { customerAuthGuard } from './guard/customer-auth.guard';
 
 
-import { AdminloginComponent } from './components/admin /adminlogin/adminlogin.component';
+import { AdminloginComponent } from './components/admin/adminlogin/adminlogin.component';
 import { AdminLayoutComponent } from './layout/admin-layout/admin-layout.component';
 import { adminauthGuard } from './guard/adminauth.guard';
+import { SellerLayoutComponent } from './layout/seller-layout/seller-layout.component';
 
 
 export const routes: Routes = [
@@ -19,8 +20,9 @@ export const routes: Routes = [
             {path:'signUp',loadComponent:()=>import('./components/user/customer/customer.component').then(m=>m.CustomerComponent)},
             {path:'login',loadComponent:()=> import('./components/user/login/login.component').then(m=>m.LoginComponent)},
             {path:'about',loadComponent:()=>import('./components/user/about/about.component').then(m=>m.AboutComponent)},
-            {path:'signupseller',loadComponent:()=>import('./components/user/seller/seller.component').then(m=>m.SellerComponent)}
-
+            {path:'signupseller',loadComponent:()=>import('./components/user/seller/seller.component').then(m=>m.SellerComponent)},
+            {path:'logincustomer',loadComponent:()=>import('./components/user/login/login.component').then(m=>m.LoginComponent)},   
+            {path:'loginseller',loadComponent:()=>import('./components/user/login/login.component').then(m=>m.LoginComponent)}
         ]
     },
     {
@@ -45,8 +47,18 @@ export const routes: Routes = [
         canActivate:[adminauthGuard],
         children :[
 
-            {path:'dashboard',loadComponent:()=>import('./components/admin /dashboard/dashboard.component').then(m=>m.DashboardComponent)},
-            {path:'category',loadComponent:()=>import('./components/admin /category/category.component').then(m=>m.CategoryComponent)}
+            {path:'dashboard',loadComponent:()=>import('./components/admin/dashboard/dashboard.component').then(m=>m.DashboardComponent)},
+            {path:'category',loadComponent:()=>import('./components/admin/category/category.component').then(m=>m.CategoryComponent)},
+            
         ]
+    },
+
+    {
+        path:'seller',
+        component:SellerLayoutComponent,
+            children:[
+                {path:'home',loadComponent:()=>import('./components/seller/home/home.component').then(m=>m.HomeComponent)}, 
+                {path:'addproduct',loadComponent:()=>import('./components/seller/product/product.component').then(m=>m.ProductComponent)}        
+            ]
     }
 ];

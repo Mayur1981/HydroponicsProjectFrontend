@@ -1,0 +1,79 @@
+<div class="d-flex flex-column min-vh-100 seller-bg">
+
+  <!-- SELLER NAVBAR -->
+  <nav class="navbar navbar-expand-lg seller-navbar sticky-top">
+    <div class="container">
+
+      <!-- LOGO -->
+      <a class="navbar-brand fw-bold logo-text">
+        🌿 Seller Panel
+      </a>
+
+      <!-- TOGGLER -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#sellerNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- NAV CONTENT -->
+      <div class="collapse navbar-collapse justify-content-between" id="sellerNav">
+
+        <!-- LEFT LINKS -->
+        <ul class="navbar-nav gap-3">
+
+          <li class="nav-item">
+            <a class="nav-link seller-link" routerLink="/seller/dashboard" routerLinkActive="active-link">
+              Dashboard
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link seller-link" routerLink="/seller/products">
+              My Products
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link seller-link" routerLink="/seller/addproduct">
+              Add Product
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link seller-link" routerLink="/seller/orders">
+              Orders
+            </a>
+          </li>
+
+        </ul>
+
+        <!-- SEARCH -->
+        <div class="search-box mx-3 d-none d-lg-block">
+          <input type="text" placeholder="Search products..." />
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="d-flex align-items-center gap-3">
+
+          <span class="seller-name">👤 {{seller?.name}}</span>
+
+          <a class="btn btn-outline-light btn-sm px-3" routerLink="/">
+            Main Site
+          </a>
+
+          <a class="btn btn-danger btn-sm px-3">
+            Logout
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- SELLER CONTENT -->
+  <div class="container flex-grow-1 my-4">
+    <router-outlet></router-outlet>
+  </div>
+
+</div>

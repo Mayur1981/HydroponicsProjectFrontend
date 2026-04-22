@@ -1,0 +1,21 @@
+.preview-img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #28a745;
+  padding: 2px;
+  transition: transform 0.2s ease;
+}
+
+.preview-img:hover {
+  transform: scale(1.1);
+}
+
+.table-img {
+  width: 60px;        /* adjust size here */
+  height: 60px;
+  object-fit: cover;  /* keeps image ratio */
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}

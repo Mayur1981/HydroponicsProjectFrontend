@@ -1,12 +1,13 @@
 import { Component } from '@angular/core';
-import { ICustomer, CustomerServiceService } from '../../../services/customer-service.service';
+import { ICustomer, CustomerService } from '../../../services/customer-service.service';
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
+import { RouterLink, RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-customer',
   standalone: true,
-  imports: [FormsModule,CommonModule],
+  imports: [FormsModule,CommonModule,RouterModule,RouterLink],
   templateUrl: './customer.component.html',
   styleUrl: './customer.component.css'
 })
@@ -24,8 +25,14 @@ export class CustomerComponent {
 
   error='';
 
-  constructor(private service:CustomerServiceService){
+  constructor(private service:CustomerService){
   }
+showPassword = false;
+
+togglePassword() {
+  this.showPassword = !this.showPassword;
+}
+
 
   save(){
      this.service.register(this.customer).subscribe({

@@ -3,7 +3,7 @@ import { API_BASE_URL } from './api.config';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 
-export interface Category {
+export interface ICategory {
   id?: number;
   name: string;
   imageUrl: string;
@@ -12,22 +12,22 @@ export interface Category {
 @Injectable({
   providedIn: 'root'
 })
-export class CategoryServiceService {
+export class CategoryService {
 
   private baseUrl = `${API_BASE_URL}/categories`;
 
   constructor(private http: HttpClient) {}
 
-  getAll(): Observable<Category []> {
-    return this.http.get<Category []>(this.baseUrl);
+  getAll(): Observable<ICategory []> {
+    return this.http.get<ICategory []>(this.baseUrl);
   }
 
-  add(category: Category): Observable<Category> {
-    return this.http.post<Category>(this.baseUrl, category);
+  add(category: ICategory): Observable<ICategory> {
+    return this.http.post<ICategory>(this.baseUrl, category);
   }
 
-  update(id: number, category: Category): Observable<Category> {
-    return this.http.put<Category>(`${this.baseUrl}/${id}`, category);
+  update(id: number, category: ICategory): Observable<ICategory> {
+    return this.http.put<ICategory>(`${this.baseUrl}/${id}`, category);
   }
 
   delete(id: number): Observable<void> {

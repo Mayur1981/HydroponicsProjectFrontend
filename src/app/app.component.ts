@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { CategoryComponent } from './components/admin /category/category.component';
+import { CategoryComponent } from './components/admin/category/category.component';
 
 @Component({
   selector: 'app-root',

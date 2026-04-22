@@ -1,7 +1,7 @@
 import { CommonModule } from '@angular/common';
 import { ChangeDetectorRef, Component, OnInit } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { Category, CategoryServiceService } from '../../../services/category-service.service';
+import { ICategory, CategoryService } from '../../../services/category-service.service';
 
 @Component({
   selector: 'app-category',
@@ -11,15 +11,15 @@ import { Category, CategoryServiceService } from '../../../services/category-ser
   styleUrl: './category.component.css'
 })
 export class CategoryComponent implements OnInit {
-  categories: Category[] = [];
-  newCategory: Category = {name: '',imageUrl: ''};
+  categories: ICategory[] = [];
+  newCategory: ICategory = {name: '',imageUrl: ''};
   isEdit = false;
   imagePreview: string | null = null;
 loading: boolean = false;
 
   // constructor(private categoryService: CategoryService) {}
   constructor(
-  private categoryService: CategoryServiceService,
+  private categoryService: CategoryService,
   private cdr: ChangeDetectorRef
 ) {}
 
@@ -113,7 +113,7 @@ loading: boolean = false;
   });
 }
 
-  editCategory(c: Category) {
+  editCategory(c: ICategory) {
     this.isEdit = true;
     this.newCategory = { ...c };
     this.imagePreview = c.imageUrl;

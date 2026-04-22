@@ -23,7 +23,7 @@ export interface ILogin{
 @Injectable({
   providedIn: 'root'
 })
-export class CustomerServiceService {
+export class CustomerService {
 private apiUrl = `${API_BASE_URL}/customer`
   constructor(private http: HttpClient) { }
 

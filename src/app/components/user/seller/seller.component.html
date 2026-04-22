@@ -1,4 +1,4 @@
-<div class="card mx-auto mt-5" style="width: 400px ;">
+<!-- <div class="card mx-auto mt-5" style="width: 400px ;">
  <div class="card-body">
     <div class="card-title text-center mb-4">Seller Register</div>
 
@@ -35,4 +35,74 @@
         Already have an account? <a>Login</a>
     </p>
  </div>
+</div> -->
+
+
+<div class="page-wrapper">
+
+  <div class="main-container">
+
+    <!-- LEFT SIDE (VISUAL / BRAND) -->
+    <div class="left-section">
+      <div class="overlay">
+        <h1>Become a Seller</h1>
+        <p>Expand your farming business and reach more customers across India.</p>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE (FORM) -->
+    <div class="right-section">
+
+      <div class="form-card">
+
+        <h2>Create Account</h2>
+
+        <div *ngIf="error" class="alert">{{error}}</div>
+
+        <div class="form-group">
+          <input type="text" [(ngModel)]="seller.name" required>
+          <label>Name</label>
+        </div>
+
+        <div class="form-group">
+          <input type="email" [(ngModel)]="seller.email" required>
+          <label>Email</label>
+        </div>
+
+        <div class="form-group">
+          <input type="number" [(ngModel)]="seller.contact" required>
+          <label>Contact</label>
+        </div>
+
+        <div class="form-group">
+          <input type="text" [(ngModel)]="seller.address" required>
+          <label>Address</label>
+        </div>
+
+        <div class="form-group">
+          <input type="text" [(ngModel)]="seller.city" required>
+          <label>City</label>
+        </div>
+
+        <div class="form-group password-group">
+          <input [type]="showPassword ? 'text' : 'password'"
+                 [(ngModel)]="seller.password" required>
+          <label>Password</label>
+          <span class="eye" (click)="togglePassword()">👁️</span>
+        </div>
+
+        <button class="btn-register" (click)="save()">
+          Create Seller Account
+        </button>
+
+        <p class="login">
+        Already have an account?
+        <a routerLink="/loginseller">Login</a>
+      </p>
+      </div>
+
+    </div>
+
+  </div>
+
 </div>

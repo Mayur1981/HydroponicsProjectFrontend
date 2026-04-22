@@ -47,13 +47,12 @@
       <td><img [src]="c.imageUrl" class="img-thumbnail" style="width: 70px; height: 70px;"></td>
       <td>{{ c.name }}</td>
       <td>
-        <button class="btn btn-sm btn-warning" >Edit</button>
-        <button class="btn btn-sm btn-danger ms-1" >Delete</button>
+        <button class="btn btn-sm btn-warning">Edit</button>
+        <button class="btn btn-sm btn-danger ms-1">Delete</button>
       </td>
     </tr>
     <tr *ngIf="!loading && categories.length === 0">
-  <td colspan="4" class="text-center">No Categories Found</td>
-</tr>
+      <td colspan="4" class="text-center">No Categories Found</td>
+    </tr>
   </tbody>
 </table>
-	

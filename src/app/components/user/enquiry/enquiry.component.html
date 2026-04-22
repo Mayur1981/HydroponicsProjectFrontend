@@ -1,4 +1,4 @@
-<div>
+<!-- <div>
     <h2>
         Enquiry Form
     </h2>
@@ -34,4 +34,66 @@
 
 
     </form>
+</div> -->
+
+
+
+<div class="enquiry-wrapper">
+
+  <div class="enquiry-container">
+
+    <!-- LEFT SIDE (INFO PANEL) -->
+    <div class="info-panel">
+      <h2>Let’s Talk 🌿</h2>
+      <p>
+        Have questions about farming, products, or hydroponics?
+        Send us your enquiry and well respond quickly.
+      </p>
+
+      <div class="info-box">
+        <p>📞 +91 7720872353</p>
+        <p>📧 hydroharvest.com</p>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE (FORM) -->
+    <div class="form-panel">
+
+      <h3>Send Enquiry</h3>
+
+      <form [formGroup]="enquiries" (ngSubmit)="save()">
+
+        <div class="form-group">
+          <input type="text" formControlName="name" required>
+          <label>Name</label>
+        </div>
+
+        <div class="form-group">
+          <input type="email" formControlName="email">
+          <label>Email</label>
+        </div>
+
+        <div class="form-group">
+          <input type="text" formControlName="contact">
+          <label>Contact</label>
+        </div>
+
+        <div class="form-group">
+          <input type="text" formControlName="subject">
+          <label>Subject</label>
+        </div>
+
+        <div class="form-group">
+          <textarea formControlName="message" rows="4"></textarea>
+          <label>Message</label>
+        </div>
+
+        <button type="submit">Send Message</button>
+
+      </form>
+
+    </div>
+
+  </div>
+
 </div>

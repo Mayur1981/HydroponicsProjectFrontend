@@ -1,0 +1,112 @@
+/* ================= WRAPPER ================= */
+.enquiry-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: 'Segoe UI', sans-serif;
+  background: url('/assets/images/contact.jpg') center/cover no-repeat;
+}
+
+/* ================= CONTAINER ================= */
+.enquiry-container {
+  width: 900px;
+  display: flex;
+  border-radius: 16px;
+  overflow: hidden;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* ================= LEFT PANEL ================= */
+.info-panel {
+  width: 40%;
+  background: #000000;
+  color: white;
+  padding: 40px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.info-panel h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.info-panel p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.info-box {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+/* ================= RIGHT PANEL ================= */
+.form-panel {
+  width: 60%;
+  background: #ffffff;
+  padding: 40px;
+}
+
+.form-panel h3 {
+  margin-bottom: 20px;
+}
+
+/* ================= INPUT ================= */
+.form-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  outline: none;
+}
+
+/* Floating label */
+.form-group label {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  background: white;
+  padding: 0 5px;
+  color: #777;
+  transition: 0.2s;
+}
+
+/* Focus effect */
+.form-group input:focus+label,
+.form-group textarea:focus+label,
+.form-group input:not(:placeholder-shown)+label,
+.form-group textarea:not(:placeholder-shown)+label {
+  top: -8px;
+  font-size: 12px;
+  color: #2e7d32;
+}
+
+/* ================= BUTTON ================= */
+button {
+  width: 100%;
+  height: 45px;
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #2e7d32, #66bb6a);
+  color: white;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+button:hover {
+  box-shadow: 0 8px 20px rgba(46, 125, 50, 0.4);
+}
